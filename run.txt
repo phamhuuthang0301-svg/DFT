@@ -1,0 +1,12 @@
+cd $HOME/atat/glue/qe/example/INPUT
+cp ../../runstruct_qe ./
+maps -d &
+touch ready
+cd 0
+../runstruct_qe &
+cat energy
+cd ..
+pollmach $HOME/atat/glue/qe/example/INPUT/runstruct_qe
+touch stop
+touch stoppoll
+mapsrep
