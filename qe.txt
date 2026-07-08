@@ -1,0 +1,8 @@
+# The rule for make atomic_species card:
+# set the ppXXX as the name of certain line
+# then, write down the elemental symbol, mass
+# and pseudo-potential name info.
+
+ppGa    Ga 69.723 Ga.pbe-dnl-rrkjus_psl.1.0.0.UPF
+ppZn    Zn 65.38 Zn.pbe-dn-rrkjus_psl.1.0.0.UPF
+ppO     O  15.9994 O.pbe-nl-rrkjus_psl.1.0.0.UPF
